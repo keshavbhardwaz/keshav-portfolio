@@ -8,7 +8,7 @@ export const SITE_DESCRIPTION =
 
 export const SOCIALS = {
 	github: 'https://github.com/keshavbhardwaz',
-	linkedin: 'https://www.linkedin.com/in/keshavbhardwaz/',
+	linkedin: 'https://www.linkedin.com/in/keshavbhardwaj/',
 	email: 'mailto:keshavec23@gmail.com',
 	emailRaw: 'keshavec23@gmail.com',
 };
